@@ -1,0 +1,2 @@
+# ndamnjoya
+myportefolio
